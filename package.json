@@ -22,7 +22,7 @@
     "unocss": "^66.7.5",
     "vite": "^8.2.0",
     "vite-plugin-solid": "^2.11.14",
-    "vitest": "^4.1.10",
+    "vitest": "^4.1.11",
     "web-ext": "^10.5.0"
   }
 }
